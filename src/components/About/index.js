@@ -1,18 +1,16 @@
-import React from 'react';
 import { useEffect, useState } from 'react';
 import {
-  faAngular,
-  faCss3,
+  faDocker,
   faGitAlt,
-  faHtml5,
-  faJsSquare,
+  faLinux,
+  faPython,
   faReact,
+  faJsSquare,
 } from '@fortawesome/free-brands-svg-icons';
 import Loader from 'react-loaders';
 import AnimatedLetters from '../AnimatedLetters';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import './index.scss'; 
-
+import './index.scss';
 
 const About = () => {
   const [letterClass, setLetterClass] = useState('text-animate');
@@ -22,10 +20,9 @@ const About = () => {
       setLetterClass('text-animate-hover');
     }, 3000);
 
-    return () => clearTimeout(timeout); // Cleanup the timeout on unmount
+    return () => clearTimeout(timeout);
   }, []);
-  
-  
+
   return (
     <>
       <div className="container about-page">
@@ -39,46 +36,35 @@ const About = () => {
           </h1>
           <div className="interactive-paragraph">
             <p>
-              I'm a very ambitious front-end developer looking for a role in an
-              established IT company with the opportunity to work with the latest
-              technologies on challenging and diverse projects.
+              I am an ML Engineer and AI Researcher focused on designing,
+              evaluating, and deploying reliable machine learning systems—from
+              calibrated clinical models and neuroevolution to production FastAPI
+              inference services.
             </p>
-            <p align="LEFT">
-            I possess unwavering confidence, a relentless spirit of curiosity, and 
-            an unyielding commitment to refining my skills through every challenge 
-            that comes my way. Each obstacle I encounter is an opportunity to elevate 
-            my capabilities as a programmer, pushing my boundaries and expanding my horizons. 
-            With an insatiable thirst for knowledge, I embark on a continuous journey of 
-            self-improvement, mastering the intricate nuances of coding and problem-solving. 
-            My passion for innovation drives me to excel, not just in my work, but in 
-            transforming the way we perceive and interact with technology.
+            <p align="left">
+              My engineering toolkit centers on Python, PyTorch, scikit-learn,
+              ONNX Runtime, FastAPI, and Docker, with an emphasis on
+              reproducible experiments, rigorous validation without data
+              leakage, and clean CI-verified software architecture.
             </p>
             <p>
-            "In a single sentence, I encapsulate the essence of a relentless hard-worker, a 
-            resourceful problem-solver, and an unwaveringly dedicated student, fueled by an 
-            insatiable passion for technology. As a fervent sports enthusiast, I bring a 
-            dynamic energy that complements my tech-obsessed mindset, forging a path that 
-            seamlessly converges innovation and determination. My pursuit of excellence 
-            extends beyond the boundaries of academia, as I actively seek a position within 
-            a pioneering Tech Company, armed with the agility to navigate diverse social media 
-            landscapes and adeptly harness the power of cutting-edge office technologies. 
-            My unshakable organizational prowess and a proven track record of orchestrating 
-            successful IT projects and volunteering initiatives further define my commitment 
-            to surpassing expectations and propelling impactful change.
+              I enjoy turning research ideas into measurable, maintainable
+              systems and collaborating across open-source and applied AI
+              teams.
             </p>
           </div>
         </div>
- 
+
         <div className="stage-cube-cont">
           <div className="cubespinner">
             <div className="face1">
-              <FontAwesomeIcon icon={faAngular} color="#DD0031" />
+              <FontAwesomeIcon icon={faPython} color="#3776AB" />
             </div>
             <div className="face2">
-              <FontAwesomeIcon icon={faHtml5} color="#F06529" />
+              <FontAwesomeIcon icon={faDocker} color="#2496ED" />
             </div>
             <div className="face3">
-              <FontAwesomeIcon icon={faCss3} color="#28A4D9" />
+              <FontAwesomeIcon icon={faLinux} color="#FCC624" />
             </div>
             <div className="face4">
               <FontAwesomeIcon icon={faReact} color="#5ED4F4" />
@@ -92,10 +78,9 @@ const About = () => {
           </div>
         </div>
       </div>
-      <Loader type="pacman"/>
+      <Loader type="pacman" />
     </>
-  )
-}
+  );
+};
 
-export default About
- 
+export default About;
