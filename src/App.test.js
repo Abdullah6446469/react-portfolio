@@ -2,14 +2,23 @@ import { render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import App from './App';
 
-test('renders home route with ML Engineer headline', () => {
+test('renders the home route with the full name and portfolio links', () => {
   render(
     <MemoryRouter initialEntries={['/']}>
       <App />
     </MemoryRouter>
   );
-  expect(screen.getByText(/ML Engineer \/ AI Researcher/i)).toBeInTheDocument();
-  expect(screen.getByRole('link', { name: /contact me/i })).toBeInTheDocument();
+
+  expect(
+    screen.getByRole('heading', { level: 1, name: /hi, i'm abdullah sattorov/i })
+  ).toBeInTheDocument();
+  expect(
+    screen.getByRole('link', { name: /view selected work/i })
+  ).toHaveAttribute('href', '/portfolio');
+  expect(screen.getByRole('link', { name: /^contact$/i })).toHaveAttribute(
+    'href',
+    '/contact'
+  );
 });
 
 test('renders portfolio route with real ML projects', () => {
