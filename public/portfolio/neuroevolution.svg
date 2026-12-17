@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+  <title id="title">Neuroevolution game simulation</title>
+  <desc id="desc">A small agent navigates moving obstacles while network nodes evolve.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17162c"/>
+      <stop offset="1" stop-color="#30204a"/>
+    </linearGradient>
+    <linearGradient id="bird" x1="0" x2="1">
+      <stop stop-color="#ffd466"/>
+      <stop offset="1" stop-color="#ff8b69"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="800" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity=".09" stroke-width="2">
+    <path d="M0 190h1000M0 380h1000M0 570h1000"/>
+  </g>
+  <g fill="#202f4b" stroke="#82dfcf" stroke-width="5">
+    <path d="M710 0h130v247H710zM710 447h130v353H710z"/>
+    <path d="M840 120h55v35h-55zM840 600h55v35h-55z"/>
+  </g>
+  <path d="M0 660h1000" stroke="#82dfcf" stroke-opacity=".35" stroke-width="5"/>
+  <g stroke="#a894ff" stroke-width="3" stroke-opacity=".55">
+    <path d="M270 280L420 190M270 280L420 360M270 480L420 360M270 480L420 550M420 190L570 280M420 360L570 280M420 360L570 470M420 550L570 470"/>
+  </g>
+  <g fill="#a894ff">
+    <circle cx="270" cy="280" r="13"/><circle cx="270" cy="480" r="13"/>
+    <circle cx="420" cy="190" r="13"/><circle cx="420" cy="360" r="13"/><circle cx="420" cy="550" r="13"/>
+    <circle cx="570" cy="280" r="13"/><circle cx="570" cy="470" r="13"/>
+  </g>
+  <g transform="translate(535 378)">
+    <ellipse cx="0" cy="0" rx="70" ry="42" fill="url(#bird)"/>
+    <path d="M-20 5q-30 36-2 40 31 3 42-23" fill="#ffb45f"/>
+    <path d="M58 -3l37 15-37 14z" fill="#ffcf63"/>
+    <circle cx="30" cy="-16" r="7" fill="#1c243c"/>
+  </g>
+  <g fill="#e9e5ff" font-family="Arial, sans-serif">
+    <text x="120" y="100" font-size="30" letter-spacing="5" opacity=".7">EVOLUTIONARY AGENTS</text>
+    <text x="120" y="710" font-size="22" opacity=".6">NEAT  ·  SEEDED EVALUATION  ·  REPLAY</text>
+  </g>
+</svg>

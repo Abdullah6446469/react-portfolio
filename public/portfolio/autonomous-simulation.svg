@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+  <title id="title">Autonomous driving simulation</title>
+  <desc id="desc">A neural vehicle uses ray sensors to detect a multi-lane road.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0e1c2b"/>
+      <stop offset="1" stop-color="#173a42"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#243448"/>
+      <stop offset="1" stop-color="#354254"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="800" fill="url(#bg)"/>
+  <path d="M340 800L445 140h110L660 800z" fill="url(#road)"/>
+  <path d="M500 780l-8-74m14-74-6-76m13-76-7-76m14-76-8-76" stroke="#eef3de" stroke-opacity=".62" stroke-width="8" stroke-linecap="round"/>
+  <path d="M470 445L389 220M480 440L455 205M520 440L548 205M530 445L615 220" stroke="#52dfc1" stroke-width="5" stroke-opacity=".72"/>
+  <g transform="translate(500 470) rotate(-7)">
+    <rect x="-48" y="-72" width="96" height="144" rx="26" fill="#54c8db" stroke="#b4fff0" stroke-width="5"/>
+    <rect x="-28" y="-43" width="56" height="38" rx="10" fill="#143347"/>
+    <circle cx="-53" cy="-42" r="8" fill="#ffd36d"/><circle cx="53" cy="-42" r="8" fill="#ffd36d"/>
+  </g>
+  <g fill="#e2f2ef" font-family="Arial, sans-serif">
+    <text x="120" y="100" font-size="30" letter-spacing="5" opacity=".7">AUTONOMOUS SIMULATION</text>
+    <text x="120" y="710" font-size="22" opacity=".6">RAY SENSORS  ·  EVOLUTION  ·  LIVE VISUALIZATION</text>
+  </g>
+</svg>

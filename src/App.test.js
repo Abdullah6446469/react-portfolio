@@ -20,4 +20,16 @@ test('renders portfolio route with real ML projects', () => {
   );
   expect(screen.getByText(/MedicalAI/i)).toBeInTheDocument();
   expect(screen.getByText(/FastAPI ML Inference Service/i)).toBeInTheDocument();
+  expect(
+    screen.getByRole('img', { name: /MedicalAI — Calibrated Clinical ML/i })
+  ).toHaveAttribute('src', '/portfolio/medical-ai.svg');
+  expect(
+    screen.getByRole('img', { name: /FastAPI ML Inference Service/i })
+  ).toHaveAttribute('src', '/portfolio/inference-service.svg');
+  expect(
+    screen.getByRole('img', { name: /NEAT Neuroevolution Flappy Bird/i })
+  ).toHaveAttribute('src', '/portfolio/neuroevolution.svg');
+  expect(
+    screen.getByRole('img', { name: /Self-Driving Car Neural Simulation/i })
+  ).toHaveAttribute('src', '/portfolio/autonomous-simulation.svg');
 });

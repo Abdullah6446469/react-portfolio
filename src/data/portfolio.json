@@ -1,25 +1,25 @@
 {
   "portfolio": [
     {
-      "cover": "/portfolio/1/one.png",
+      "cover": "/portfolio/medical-ai.svg",
       "title": "MedicalAI — Calibrated Clinical ML",
-      "description": "Leakage-free clinical tabular risk modeling, probability calibration (ECE/Brier), subgroup fairness audit, and FastAPI inference.",
+      "description": "Clinical tabular risk modeling with calibrated probabilities, subgroup performance audits, and a FastAPI inference endpoint.",
       "url": "https://github.com/Abdullah6446469/MedicalAI"
     },
     {
-      "cover": "/portfolio/1/one.png",
+      "cover": "/portfolio/inference-service.svg",
       "title": "FastAPI ML Inference Service",
       "description": "Production-style async FastAPI + ONNX Runtime & scikit-learn microservice with dynamic micro-batching, Prometheus metrics, and Docker.",
       "url": "https://github.com/Abdullah6446469/fastapi_learning"
     },
     {
-      "cover": "/portfolio/1/one.png",
+      "cover": "/portfolio/neuroevolution.svg",
       "title": "NEAT Neuroevolution Flappy Bird",
       "description": "Modular NEAT evolutionary RL environment with headless training, deterministic evaluation, replay, and procedural rendering.",
       "url": "https://github.com/Abdullah6446469/AI-trained-Game"
     },
     {
-      "cover": "/portfolio/1/one.png",
+      "cover": "/portfolio/autonomous-simulation.svg",
       "title": "Self-Driving Car Neural Simulation",
       "description": "Browser-based 2D autonomous driving simulator using ray-casting sensors and feedforward neural networks.",
       "url": "https://github.com/Abdullah6446469/SelfDrivingCar"

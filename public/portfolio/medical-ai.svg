@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+  <title id="title">Calibrated clinical risk modeling</title>
+  <desc id="desc">A probability curve, calibration grid, and referral decision markers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101b2d"/>
+      <stop offset="1" stop-color="#142f3b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#4de0bd"/>
+      <stop offset="1" stop-color="#6cb8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="800" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".1">
+    <path d="M170 160v450h660M170 510h660M170 410h660M170 310h660M330 160v450M500 160v450M670 160v450"/>
+  </g>
+  <path d="M190 566C285 534 314 515 378 474s91-81 151-96 88-9 128-83 89-95 150-122" fill="none" stroke="url(#line)" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#101b2d" stroke="#8fffe1" stroke-width="8">
+    <circle cx="190" cy="566" r="13"/><circle cx="378" cy="474" r="13"/>
+    <circle cx="529" cy="378" r="13"/><circle cx="657" cy="295" r="13"/>
+    <circle cx="807" cy="173" r="13"/>
+  </g>
+  <g fill="#4de0bd" fill-opacity=".12" stroke="#4de0bd" stroke-opacity=".45">
+    <circle cx="780" cy="590" r="58"/><circle cx="780" cy="590" r="34"/><circle cx="780" cy="590" r="10"/>
+  </g>
+  <path d="M780 590l34-25" stroke="#4de0bd" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#d9e8f2" font-family="Arial, sans-serif">
+    <text x="170" y="100" font-size="30" letter-spacing="5" opacity=".7">RELIABLE ML</text>
+    <text x="170" y="700" font-size="22" opacity=".6">CALIBRATION  ·  UNCERTAINTY  ·  REFERRAL</text>
+  </g>
+</svg>
