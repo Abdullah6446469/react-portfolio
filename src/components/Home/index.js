@@ -2,27 +2,12 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Loader from 'react-loaders';
 import AnimatedLetters from '../AnimatedLetters';
-import LogoTitle from '../../assets/images/logo-a-copy.png';
 import Logo from './Logo';
 import './index.scss';
 
 const Home = () => {
   const [letterClass, setLetterClass] = useState('text-animate');
-  const nameArray = ['b', 'd', 'u', 'l', 'l', 'a', 'h'];
-  const jobArray = [
-    'M',
-    'L',
-    ' ',
-    'E',
-    'n',
-    'g',
-    'i',
-    'n',
-    'e',
-    'e',
-    'r',
-    '.',
-  ];
+  const nameArray = Array.from('Abdullah Sattorov');
 
   useEffect(() => {
     const timeoutId = setTimeout(() => {
@@ -38,29 +23,31 @@ const Home = () => {
     <>
       <div className="container home-page">
         <div className="text-zone">
-          <h1>
-            <span className={letterClass}>H</span>
-            <span className={`${letterClass} _12`}>i,</span>
+          <p className="hero-kicker">Applied ML · Research · Inference</p>
+          <h1 aria-label="Hi, I'm Abdullah Sattorov">
+            <span className={letterClass}>Hi,</span>
             <br />
-            <span className={`${letterClass} _13`}>I</span>
-            <span className={`${letterClass} _14`}>&apos;m</span>
-            <img src={LogoTitle} alt="A" />
+            <span className={letterClass}>I'm</span>
+            <br />
             <AnimatedLetters
               letterClass={letterClass}
               strArray={nameArray}
               idx={15}
             />
-            <br />
-            <AnimatedLetters
-              letterClass={letterClass}
-              strArray={jobArray}
-              idx={22}
-            />
           </h1>
-          <h2>ML Engineer / AI Researcher / PyTorch &amp; FastAPI</h2>
-          <Link to="/contact" className="flat-button">
-            CONTACT ME
-          </Link>
+          <h2>Machine Learning Engineer &amp; AI Researcher</h2>
+          <p className="hero-summary">
+            I build reliable ML systems through careful evaluation, calibrated
+            predictions, and dependable inference.
+          </p>
+          <div className="home-actions">
+            <Link to="/portfolio" className="flat-button">
+              View selected work
+            </Link>
+            <Link to="/contact" className="flat-button secondary">
+              Contact
+            </Link>
+          </div>
         </div>
         <Logo />
       </div>
