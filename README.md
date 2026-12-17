@@ -1,5 +1,7 @@
 # Developer Portfolio (React)
 
+[![React Portfolio CI](https://github.com/Abdullah6446469/react-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Abdullah6446469/react-portfolio/actions/workflows/ci.yml)
+
 Personal React portfolio application for **Abdullah Sattorov** (ML Engineer & AI Researcher) featuring animated navigation, project showcase, about section, and contact form.
 
 ## Features
