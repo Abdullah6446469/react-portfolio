@@ -4,14 +4,25 @@
     left: 10%;
     top: 50%;
     transform: translateY(-50%);
-    width: 40%;
+    width: min(52%, 720px);
     max-height: 90%;
+  }
+
+  .hero-kicker {
+    color: #ffd700;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 0 0 16px;
+    text-transform: uppercase;
+    animation: fadeIn 1s 0.6s backwards;
   }
 
   h1 {
     color: #fff;
-    font-size: 56px;
-    line-height: 53px;
+    font-size: clamp(44px, 4.5vw, 68px);
+    line-height: 1.04;
     margin: 0;
     font-family: 'Coolvetica';
     font-weight: 400;
@@ -38,49 +49,73 @@
       animation: fadeIn 1s 1.7s backwards;
       opacity: 0.6;
     }
-
-    img {
-      margin-left: 20px;
-      opacity: 0;
-      width: 44px;
-      height: auto;
-      animation: rotateIn 1s linear both;
-      animation-delay: 1.4s;
-    }
   }
 
   h2 {
-    color: #8d8d8d;
+    color: #d1d8dd;
     margin-top: 20px;
+    margin-bottom: 0;
     font-weight: 400;
-    font-size: 11px;
+    font-size: 14px;
+    line-height: 1.5;
     font-family: sans-serif;
-    letter-spacing: 3px;
+    letter-spacing: 1.5px;
     animation: fadeIn 1s 1.8s backwards;
   }
 
-  .flat-button {
-    color: #ffd700;
-    font-size: 13px;
-    font-weight: 400;
-    letter-spacing: 4px;
+  .hero-summary {
+    color: #aeb9c1;
     font-family: sans-serif;
-    text-decoration: none;
-    padding: 10px 18px;
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 14px 0 0;
+    max-width: 540px;
+    animation: fadeIn 1s 1.9s backwards;
+  }
+
+  .home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+  }
+
+  .flat-button {
+    align-items: center;
     border: 1px solid #ffd700;
-    margin-top: 25px;
-    float: left;
-    animation: fadeInAnimation 1s 1.8s backwards;
+    box-sizing: border-box;
+    color: #ffd700;
+    display: inline-flex;
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    justify-content: center;
+    letter-spacing: 1.5px;
+    min-height: 44px;
+    padding: 10px 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background-color 160ms ease, color 160ms ease;
     white-space: nowrap;
 
-    &:hover {
+    &:hover,
+    &:focus-visible {
       background: #ffd700;
-      color: #333;
+      color: #022c43;
+    }
+
+    &.secondary {
+      border-color: #667c89;
+      color: #e5eaed;
+
+      &:hover,
+      &:focus-visible {
+        background: #e5eaed;
+        color: #022c43;
+      }
     }
   }
 }
-
-
 
 @media screen and (max-width: 1200px) {
   .tags,
@@ -93,22 +128,19 @@
     position: initial;
     width: 100%;
     transform: none;
-    padding: 10px;
+    padding: 24px;
     box-sizing: border-box;
   }
 
-  .home-page .flat-button {
-    float: none;
-    display: block;
-    margin: 20px auto 0 auto;
-    width: 124px;
+  .home-page .home-actions {
+    justify-content: flex-start;
   }
 
   .logo-container {
     position: relative;
     width: 100px;
     height: auto;
-    top: 50px;
+    top: 30px;
     right: 0;
     box-sizing: border-box;
     margin: auto;
@@ -122,5 +154,28 @@
     bottom: auto;
     left: 0;
     margin: auto;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .home-page .text-zone {
+    padding: 20px 16px;
+  }
+
+  .home-page h1 {
+    font-size: clamp(38px, 11vw, 50px);
+  }
+
+  .home-page .hero-summary {
+    font-size: 15px;
+  }
+
+  .home-page .home-actions {
+    gap: 10px;
+  }
+
+  .home-page .flat-button {
+    letter-spacing: 1px;
+    padding: 10px 12px;
   }
 }
