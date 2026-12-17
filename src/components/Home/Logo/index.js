@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import gsap from 'gsap-trial';
+import gsap from 'gsap';
 import LogoS from '../../../assets/images/logo-icon3.png';
 import './index.scss';
 
